@@ -1,4 +1,4 @@
-# 精选扩散模型综述论文 Awesome Review Papers on Diffusion Models
+# 精选扩散模型综述论文 Awesome Review Papers on Diffusion Models and Flow Matching
 
 如果你想开始学习 **扩散模型的基础知识**，这些论文真的非常棒！  
 即使你觉得扩散模型难以理解，这些综述论文都用相对简单的语言解释了复杂概念，是入门与进阶的绝佳资源。  
