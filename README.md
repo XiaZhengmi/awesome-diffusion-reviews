@@ -8,6 +8,17 @@
 
 ## 按年份分类的综述论文 Review Papers by Year
 ### 2026
+### 2026
+- [A Survey of Diffusion Models: Methods and Applications](https://www.mdpi.com/2076-3417/16/5/2482) – **H. Ma et al.**
+- [Diffusion Models and Representation Learning: A Survey](https://doi.org/10.1109/TPAMI.2026.3658965) – **M. Fuest et al.**
+- [A Taxonomy of Generative Models with a Focus on Diffusion Models and Denoising Techniques](https://www.mdpi.com/2079-9292/15/6/1293)
+- [Preference Alignment on Diffusion Models: A Comprehensive Survey for Image Generation and Editing](https://doi.org/10.1016/j.cosrev.2026.100900) – **S. Wu et al.**
+- [Beyond Image Generation: Visual Data Analysis with Diffusion Models—A Comprehensive Survey](https://doi.org/10.1007/s10462-026-11615-5) – **B. Olechno et al.**
+- [Diffusion Models for Brain Imaging Computing: A Survey of Frameworks and Applications](https://doi.org/10.1186/s40708-026-00301-5) – **Y. B. M. Osman et al.** 医学
+- [Trustworthy Text-to-Image Diffusion Models: A Timely and Focused Survey](https://doi.org/10.1016/j.inffus.2026.104264) – **Y. Zhang et al.**
+- [Controllable Generation With Text-to-Image Diffusion Models: A Survey](https://doi.org/10.1109/TPAMI.2025.3646548) – **P. Cao et al.**
+- [A Survey on Adversarial Attacks and Defenses for Diffusion Models Across Multiple Modalities](https://arxiv.org/abs/2609.05503) – **O. Kara et al.**
+- [Recent Advances in Human Preference Alignment of Text-to-Image Diffusion Models](https://doi.org/10.1016/j.neucom.2026.134466)
 - [Fusing LLMs and diffusion models: A comprehensive survey of progress, challenges, and future directions in generative AI](https://www.sciencedirect.com/science/article/abs/pii/S1574013725001571?utm_source=chatgpt.com) – **Benjdira et al.**
 - [On the Design Fundamentals of Diffusion Models: A Survey](https://www.sciencedirect.com/science/article/pii/S0031320325005941) – **Chang et al.** 
 - [A Systematic Review of Diffusion Models for Medical Image‑Based Diagnosis: Methods, Taxonomies, Clinical Integration, Explainability, and Future Directions](https://www.mdpi.com/2075-4418/16/2/211/pdf?version=1767948086) – **Azad et al.** 医学
@@ -16,7 +27,7 @@
 ### 2025
 - [Diffusion models in low-level vision: A survey](https://ieeexplore.ieee.org/iel8/34/4359286/10902142.pdf) – **C. He et al.**
 - [Efficient diffusion models: A comprehensive survey from principles to practices](https://arxiv.org/pdf/2410.11795) – **Z. Ma et al.**
-- [Exploring Diffusion Models for Oral Health Applications: A Conceptual Review](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11104086) – **M. Tabejamaat et al.** 医学
+- [Exploring Diffusion Models for Oral Health Applications: A Conceptual Review, Deep learning for Dentistry](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11104086) – **M. Tabejamaat et al.** 医学
 - [Diffusion model-based image editing: A survey](https://arxiv.org/pdf/2402.17525)
 - [Diffusion Models in Recommendation Systems: A Survey](https://arxiv.org/pdf/2501.10548) – **T.R. Wei et al.**
 - [Efficient diffusion models: A survey](https://arxiv.org/pdf/2502.06805) – **H. Shen et al.**
