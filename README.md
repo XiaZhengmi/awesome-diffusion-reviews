@@ -8,7 +8,6 @@
 
 ## 按年份分类的综述论文 Review Papers by Year
 ### 2026
-### 2026
 - [A Survey of Diffusion Models: Methods and Applications](https://www.mdpi.com/2076-3417/16/5/2482) – **H. Ma et al.**
 - [Diffusion Models and Representation Learning: A Survey](https://doi.org/10.1109/TPAMI.2026.3658965) – **M. Fuest et al.**
 - [A Taxonomy of Generative Models with a Focus on Diffusion Models and Denoising Techniques](https://www.mdpi.com/2079-9292/15/6/1293)
