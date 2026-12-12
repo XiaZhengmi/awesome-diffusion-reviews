@@ -53,7 +53,7 @@
 - [Diffusion models for medical image analysis: A comprehensive survey](https://arxiv.org/pdf/2211.07804) – **A. Kazerouni et al.** 医学
 - [Understanding Diffusion Models: A Unified Perspective](https://arxiv.org/pdf/2208.11970) - **C. Luo**
 
-# Hottest and most promising research directions in Diffusion models for 2026
+# Hottest and most promising research directions in diffusion models and flow matching techniques for 2027
 ## Based on accepted papers in NeurIPS 2026
 
 ### Diffusion + Reinforcement Learning / Preference Optimization (Huge Trend)
